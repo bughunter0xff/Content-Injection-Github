@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200">
+  <rect width="500" height="200" fill="#eee"/>
+  <text x="10" y="30" font-size="16">baseline SVG rendered</text>
+  <foreignObject x="10" y="50" width="480" height="60">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font:14px sans-serif;color:#b00;">
+      FOREIGNOBJECT_HTML_RENDERED
+    </div>
+  </foreignObject>
+  <script type="text/javascript">
+    document.documentElement.appendChild(
+      document.createElementNS("http://www.w3.org/2000/svg","text")
+    ).textContent = "SCRIPT_EXECUTED origin=" + document.domain;
+  </script>
+</svg>
